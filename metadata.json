@@ -1,0 +1,5 @@
+{
+  "name": "AICOTPS Profit Calculator",
+  "description": "A high-precision daily compounding profit calculator for AICOTPS, featuring iterative calculation logic, weekend toggles, and detailed daily, weekly, and monthly growth breakdowns.",
+  "requestFramePermissions": []
+}
